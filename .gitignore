@@ -1,0 +1,187 @@
+# ============================================
+# BANKING APPLICATION - MODULITHIC STRUCTURE
+# Enhanced security and best practices
+# ============================================
+
+### Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Maven wrapper (keep the .jar but ignore if it gets re-downloaded)
+!.mvn/wrapper/maven-wrapper.jar
+
+### IDE - IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.idea_modules/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/contentModel.xml
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+.idea/**/gradle.xml
+.idea/**/libraries
+.idea/**/mongodb.xml
+.idea/**/runConfigurations/
+
+### IDE - Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+.idea/
+
+### IDE - NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### IDE - VS Code ###
+.vscode/
+.code-workspace
+*.code-workspace
+
+### Java ###
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+### Spring Boot Specific ###
+application-dev.properties
+application-prod.properties
+application-staging.properties
+application-*.properties
+!application-example.properties
+!application-test.properties
+!application-localhost.properties
+bootstrap-dev.yml
+bootstrap-prod.yml
+bootstrap-*.yml
+!bootstrap-example.yml
+application-*.yml
+!application-example.yml
+
+### Banking Application - Security Sensitive ###
+# NEVER commit these files!
+*.secret.properties
+*.secret.yml
+*.key
+*.p12
+*.jks
+*.pem
+*.crt
+*.cer
+*.private
+.env
+.env.*
+!.env.example
+**/secrets/
+**/credentials/
+**/keys/
+
+### Database ###
+# Database migration files with sensitive data
+**/db/migration/*_encrypted.sql
+**/db/migration/*_data.sql
+**/db/seeds/
+*.db
+*.sqlite
+*.sqlite3
+
+### Logs ###
+logs/
+log/
+**/logs/
+**/log/
+*.log
+*.log.gz
+*.trace
+*.dump
+
+### Operating System ###
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+
+### Test ###
+test-output/
+coverage/
+jacoco/
+target/surefire-reports/
+target/failsafe-reports/
+target/jacoco-report/
+
+### Build Tools ###
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+### Docker ###
+docker-compose.override.yml
+*.pid
+*.pid.lock
+
+### Kubernetes ###
+**/k8s/secrets.yaml
+**/k8s/*-secrets.yaml
+!**/k8s/secrets-example.yaml
+
+### Application Specific ###
+# Banking app specific ignores
+**/reports/
+**/statements/
+**/exports/
+**/temp/
+**/uploads/
+**/downloads/
+**/backups/
+
+# Actuator endpoints (if exposing)
+**/management/
+
+# Custom banking rules
+**/data/cache/
+**/data/liquibase/
